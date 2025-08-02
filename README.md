@@ -10,10 +10,10 @@ This is a simple Theme UI project built with **React + Vite** using **TypeScript
 
 ### Installation
 
-git clone <your-repo-url>
-cd your-project-folder
-npm install
-npm run dev
+- git clone <https://github.com/Ankur17s/MultiTheme.git>
+- cd MultiTheme
+- npm install
+- npm run dev
 
 ## Project Structure
 
