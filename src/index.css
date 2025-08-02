@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* styles/index.css */
+.theme-one {
+  --bg-color: #ffffff;
+  --text-color: #111;
+  font-family: "Inter", sans-serif;
+}
+
+.theme-two {
+  --bg-color: #1a1a1a;
+  --text-color: #1a1a1a;
+  font-family: "Merriweather", serif;
+}
+
+.theme-three {
+  --bg-color: #fef3c7;
+  --text-color: #1e40af;
+  font-family: "Pacifico", cursive;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
